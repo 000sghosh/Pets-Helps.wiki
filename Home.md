@@ -1,17 +1,15 @@
-Welcome to the Tips Tricks and Guides wiki!
+Welcome to the Pets Helps wiki!
 
 
-This blog is about tips tricks and guides of Blogging, Marketing, Search Engine Optimization, Maney Making etc.
+This is about Pets and Animals.
 
 
 Read Articles : 
 
-1> [10 Simple Steps to Make Money Blogging](https://www.tipstricksnguides.com/2020/07/10-simple-steps-to-make-money-blogging.html)
+1> [Police Dog Breeds](https://www.petshelps.com/2022/01/best-police-dog-breeds.html)
 
-2> [Best Tips For Blog Marketing-Easy ways to Promote blog
-](https://www.tipstricksnguides.com/2020/07/best-tips-for-blog-marketing-easy-ways.html)
+2> [Pet Dog Names List](https://www.petshelps.com/2022/01/pet-dog-names-list.html)
 
-3> [Process of Link Building for a Blog](https://www.tipstricksnguides.com/2020/07/process-of-link-building-for-blog.html)
+3> [Best Guard Dogs](https://www.petshelps.com/2021/11/best-guard-dog-breeds.html)
 
-4> [Simple and Most Effective Blog Marketing Guides
-](https://www.tipstricksnguides.com/2020/07/simple-and-most-effective-blog.html)
+4> [Train my Dog](https://www.petshelps.com/2021/09/top-10-training-tips-for-your-pet-dog.html)
